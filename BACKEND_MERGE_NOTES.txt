@@ -1,0 +1,29 @@
+TADREEBCOM backend merge notes
+
+What was done:
+- The old Node.js/Express/MySQL backend was added to the new frontend.
+- New frontend design was kept; only backend connection files were added/adjusted.
+- Added/kept API support for login, signup, students, companies, internships, applications, home stats, and admin stats.
+- Added backend checks for student application limit: max 5 applications per student.
+- Added backend checks for internship max applicants. When full, application is blocked and status can become Full.
+- Added internship statuses: Pending, Approved, Rejected, Closed, Full.
+- Added admin endpoints to approve/reject companies and internships.
+- Added student/company contact fields in API results: email and phone where available.
+
+Run:
+1. npm install
+2. Create/update .env using .env.example
+3. npm start
+4. Open http://localhost:3000/index.html
+
+Default admin login if not set in .env:
+Email: admin@tadreeb.com
+Password: admin123
+
+Important:
+- This project still depends on your MySQL database/table names from the old backend.
+- server.js tries to add missing columns automatically when possible.
+- If your database user does not have ALTER permission, add these columns manually:
+  students.phone_number
+  training_providers.status, phone_number, website, description
+  internships.status, max_applicants, slug, category

@@ -1,0 +1,12 @@
+Contact visibility update
+
+Student side:
+- Internship detail pages now contain company Email and Phone placeholders.
+- dynamic-detail.js fills companyEmail/companyPhone from backend fields such as company_email, provider_email, email, company_phone, provider_phone, phone.
+- My Applications table now has a CONTACT column for company email and phone.
+
+Company side:
+- Applicant cards now show student email and phone from backend fields such as student_email, email, studentEmail, student_phone, phone, studentPhone.
+- Recent applicants area shows student email instead of an empty date-only placeholder.
+
+Backend should return these fields in application/internship APIs so the UI displays them automatically.

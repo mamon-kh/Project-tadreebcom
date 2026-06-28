@@ -1,0 +1,15 @@
+APPLICATION LIMITS UPDATE
+
+Student side:
+- A student cannot apply to more than 5 internships.
+- Before sending an application, JS checks current applications from /applications?studentId=ID.
+- Internship buttons show Full and become disabled when applicants_count reaches max_applicants.
+
+Company side:
+- Post Internship form includes Max applicants.
+- The submitted payload sends both maxApplicants and max_applicants for backend compatibility.
+
+Backend fields expected:
+- internships.max_applicants or maxApplicants
+- internships.applicants_count/current_applicants/applicants
+- applications?studentId=ID should return array or { count }.

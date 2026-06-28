@@ -1,0 +1,7 @@
+Signup fix notes:
+- Fixed signup button not responding.
+- Removed duplicate id issue in signup.html.
+- Student fields now send first_name, last_name, full_name, email, phone, university, major.
+- Company fields now use unique ids: companyEmail, companyPhone, companyPassword.
+- Disabled hidden role fields so hidden required inputs do not block form submit.
+- Backend endpoint remains: POST /api/signup.

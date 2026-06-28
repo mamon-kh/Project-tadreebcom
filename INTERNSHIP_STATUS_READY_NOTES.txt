@@ -1,0 +1,19 @@
+INTERNSHIP STATUS READY NOTES
+
+What was prepared:
+- Company-posted internships now send status: Pending by default.
+- Admin internships page now has Accept / Reject / Close actions.
+- Company listings page displays the current internship status from backend.
+- Supported statuses in UI: Pending, Approved, Rejected, Closed, Full.
+- If applicants_count reaches max_applicants while status is Approved/Active, the UI shows Full.
+
+Expected backend endpoints:
+- GET /internships
+- GET /internships?companyId={companyId}
+- POST /internships
+- PATCH /internships/{id}/status with body: { "status": "Approved" | "Rejected" | "Closed" | "Pending" }
+- DELETE /internships/{id}
+
+Important:
+- Backend/database must store and return status for every internship.
+- Company page depends on the returned status value to update automatically.

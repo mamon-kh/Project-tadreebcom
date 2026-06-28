@@ -1,0 +1,27 @@
+Backend-ready cleanup done:
+
+- Removed admin fake JavaScript datasets.
+- Admin dashboard, company approvals, admin internship list now wait for backend API data.
+- Dashboard static fake numbers were changed to 0/empty defaults.
+- Company dashboard title is generic and can be filled from login/backend data.
+- Internship detail pages now include js/dynamic-detail.js, which clears old static detail text and loads internship details from API.
+- Company list no longer links to hard-coded company profile pages; it uses companyId filter for real backend data.
+
+Expected API_BASE is set in js/common.js:
+http://localhost:3000/api
+
+Useful endpoints expected by the frontend:
+GET /internships
+GET /internships/:idOrSlug
+GET /internships?slug=...
+POST /internships
+DELETE /internships/:id
+GET /companies
+PATCH /companies/:id/status
+GET /applications
+GET /applications?studentId=...
+GET /applications/company?companyId=...
+POST /applications
+PATCH /applications/:id
+GET /students
+GET /admin/stats optional
